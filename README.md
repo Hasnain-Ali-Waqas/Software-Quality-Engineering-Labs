@@ -1,7 +1,7 @@
-## Student Information
+# Student Information
 
 - Name: HASNAIN ALI WAQAS
-- Registration Number: CSC-23F-117
+- ID Number: CSC-23F-117
 - Semester: BSCS-07
 - Section: CS-7B
 - Course: Software Quality Engineering
