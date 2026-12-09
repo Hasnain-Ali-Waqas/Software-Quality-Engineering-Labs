@@ -1,3 +1,14 @@
+## Student Information
+
+- Name: HASNAIN ALI WAQAS
+- Registration Number: CSC-23F-117
+- Semester: BSCS-07
+- Section: CS-7B
+- Course: Software Quality Engineering
+- Lab Instructor: Hassan Raza
+
+
+
 # Output edition
 
 This copy includes actual recorded evidence for **39 primary activities**:
