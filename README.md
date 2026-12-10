@@ -2,7 +2,8 @@
 
 - Name: HASNAIN ALI WAQAS
 - ID Number: CSC-23F-117
-- Semester: BSCS-07
+- Semester: 07
+- Program: BSCS
 - Section: CS-7B
 - Course: Software Quality Engineering
 - Lab Instructor: Hassan Raza
